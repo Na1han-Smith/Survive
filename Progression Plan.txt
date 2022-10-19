@@ -1,0 +1,50 @@
+___GAME MECHANICS___
+
+
+PLAYER
+Health   - creature damage               | restored from sleeping 
+Stamina  - slows movement, if 0 = dead   | restored from eating
+  
+
+INPUT
+E       - gather
+R       - craft menu
+Q       - cook
+Space   - attack
+Wasd    - move
+
+GATHER
+Trees    - wood
+Rock     - stone
+Cow      - leather
+Sheep    -  wool
+Animals  -  meat
+Veggie Patch - potatoes or carrots
+
+CRAFTING
+Wood       - sticks
+Axe        - stone + sticks.            (only way to gather wood)
+Sword      - stone + sticks.            (only way to fight creatures)
+Armour     - leather                    (+5 HP for every creature attack)
+Lighter    - sticks + sticks            (To craft campfire)
+Campfire   - wood + lighter + sticks    (keep player warm, cook food)
+Bed        - wood + wool                (restores health)
+
+COOK
+raw meat   - meat                       (if by campfire, replace raw meat with meat) 
+
+ANIMATIONS
+player up/down/left/right   (basic running)
+player sword attack         (kill creatures, animals)
+gather with hands           (for picking up sticks and veggies)
+gather/mine with axe        (for gathering from trees, rocks)
+sheep movement              (basic random wondering)
+cow movement                (basic random wondering)
+other animals movement      (basic random wondering)
+creatures animation         (AI wonder, then towrds player when near)
+creatures attack         
+	
+	can't pick up bed or campfire after placed, can be reused but required to be recrafted to place a new one
+	weapons and tools deplete so player must constantly gather and craft more
+	if player dies, game over and display days survived
+
