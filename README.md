@@ -3,7 +3,7 @@
 **Survive** is a 2D isometric wilderness survival game built around exploration, crafting, resource gathering, and staying alive for as long as possible.
 The player wakes up alone in the wilderness with no food, shelter, tools, or weapons. To survive, they must gather materials, craft useful items, manage their stats, and defend themselves from dangerous creatures.
 
-![alt text](image.png)
+![alt text](/docs/image.png)
 
 
 ## High Concept
@@ -44,7 +44,7 @@ Examples include:
 - Food from animals or plants
 - Crafting materials from wilderness objects
 
-![alt text](image-2.png)
+![alt text](/docs/image-2.png)
 
 When the player gets close to a gatherable object and interacts with it, the material is added to their inventory and the object is removed from the world.
 
@@ -60,7 +60,8 @@ Craftable items may include:
 - Beds or shelters
 - Survival equipment
 
-![alt text](image-1.png)
+![alt text](/docs/image-1.png)
+
 The crafting menu shows available craftables, required materials, and the player's inventory.
 
 ## Cooking
